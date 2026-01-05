@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nuansa LOKER - Referensi Lowongan Kerja Terpercaya</title>
+    <meta name="description" content="Nuansa LOKER (Lowongan Kerja) - Kumpulan referensi website cari kerja terpercaya untuk berbagai bidang industri di Indonesia.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            transition: background-color 0.3s, color 0.3s;
+        }
+
+        .dark-mode {
+            background-color: #0f172a;
+            color: #f1f5f9;
+        }
+
+        .card-job {
+            transition: transform 0.2s ease;
+        }
+
+        .card-job:hover {
+            transform: translateY(-5px);
+        }
+
+        .scroll-top {
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.3s;
+        }
+
+        .scroll-top.show {
+            opacity: 1;
+            visibility: visible;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900">
+
+    <!-- Header & Dark Mode Toggle -->
+    <header class="fixed top-0 w-full z-50 bg-white/80 dark:bg-slate-900/80 backdrop-blur-md border-b border-slate-200 dark:border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <div class="w-8 h-8 bg-blue-600 rounded-lg flex items-center justify-center text-white font-bold">N</div>
+                <h1 class="text-xl font-bold tracking-tight">Nuansa <span class="text-blue-600">LOKER</span></h1>
+            </div>
+            <button id="theme-toggle" class="p-2 rounded-full hover:bg-slate-200 dark:hover:bg-slate-700 transition-colors">
+                <i id="theme-icon" class="fas fa-moon text-lg"></i>
+            </button>
+        </div>
+    </header>
+
+    <main class="pt-24 pb-20 px-4 max-w-7xl mx-auto">
+        
+        <!-- Top Ad Unit -->
+        <div class="mb-10 w-full overflow-hidden rounded-xl bg-white dark:bg-slate-800 p-2 shadow-sm border border-slate-200 dark:border-slate-700">
+            <p class="text-[10px] text-center text-slate-400 mb-1 uppercase tracking-widest">Advertisement</p>
+            <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5073105961173577" crossorigin="anonymous"></script>
+            <ins class="adsbygoogle"
+                 style="display:block"
+                 data-ad-client="ca-pub-5073105961173577"
+                 data-ad-slot="2715110824"
+                 data-ad-format="auto"
+                 data-full-width-responsive="true"></ins>
+            <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+        </div>
+
+        <div class="flex flex-col lg:flex-row gap-8">
+            
+            <!-- Main Content -->
+            <div class="lg:w-2/3">
+                <section class="mb-8">
+                    <h2 class="text-3xl font-extrabold mb-4">Temukan Karir Impian Anda</h2>
+                    <p class="text-slate-600 dark:text-slate-400 leading-relaxed mb-8 text-lg">
+                        Nuansa LOKER menyusun daftar website pencarian kerja paling kredibel dan terpercaya untuk membantu Anda menemukan peluang karir di berbagai sektor industri secara aman dan cepat.
+                    </p>
+
+                    <!-- Job Cards Grid -->
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4" id="job-list">
+                        <!-- Cards will be populated by JS -->
+                    </div>
+                </section>
+            </div>
+
+            <!-- Sidebar Ad Unit -->
+            <aside class="lg:w-1/3">
+                <div class="sticky top-24 p-4 rounded-2xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 shadow-sm">
+                    <p class="text-[10px] text-center text-slate-400 mb-3 uppercase tracking-widest font-semibold">Sponsor</p>
+                    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5073105961173577" crossorigin="anonymous"></script>
+                    <ins class="adsbygoogle"
+                         style="display:block"
+                         data-ad-client="ca-pub-5073105961173577"
+                         data-ad-slot="5365324894"
+                         data-ad-format="auto"
+                         data-full-width-responsive="true"></ins>
+                    <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+                    
+                    <div class="mt-8 p-4 bg-blue-50 dark:bg-blue-900/20 rounded-xl">
+                        <h3 class="font-bold text-blue-700 dark:text-blue-400 mb-2">Tips Melamar Kerja</h3>
+                        <ul class="text-sm space-y-2 text-slate-600 dark:text-slate-300">
+                            <li>• Pastikan CV dalam format ATS-friendly.</li>
+                            <li>• Riset profil perusahaan sebelum interview.</li>
+                            <li>• Hati-hati terhadap penipuan berbayar.</li>
+                        </ul>
+                    </div>
+                </div>
+            </aside>
+        </div>
+
+        <!-- Footer Ad Unit -->
+        <div class="mt-16 w-full overflow-hidden rounded-xl bg-white dark:bg-slate-800 p-2 shadow-sm border border-slate-200 dark:border-slate-700">
+            <p class="text-[10px] text-center text-slate-400 mb-1 uppercase tracking-widest">Advertisement</p>
+            <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5073105961173577" crossorigin="anonymous"></script>
+            <ins class="adsbygoogle"
+                 style="display:block"
+                 data-ad-client="ca-pub-5073105961173577"
+                 data-ad-slot="4698276339"
+                 data-ad-format="auto"
+                 data-full-width-responsive="true"></ins>
+            <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+        </div>
+
+    </main>
+
+    <footer class="bg-white dark:bg-slate-900 border-t border-slate-200 dark:border-slate-800 py-10 px-4 text-center">
+        <p class="text-slate-500 text-sm">&copy; 2024 Nuansa LOKER. Bagian dari nuansa.net. Seluruh hak cipta dilindungi.</p>
+    </footer>
+
+    <!-- Floating Action Buttons -->
+    <div class="fixed bottom-6 right-6 flex flex-col space-y-4">
+        <!-- Scroll Top -->
+        <button id="btn-up" class="scroll-top w-12 h-12 bg-blue-600 text-white rounded-full shadow-lg flex items-center justify-center hover:bg-blue-700 transition-all focus:outline-none">
+            <i class="fas fa-chevron-up"></i>
+        </button>
+        <!-- Home Link -->
+        <a href="https://nuansa.net" target="_blank" class="w-12 h-12 bg-slate-800 dark:bg-slate-700 text-white rounded-full shadow-lg flex items-center justify-center hover:scale-110 transition-transform">
+            <i class="fas fa-home"></i>
+        </a>
+    </div>
+
+    <script>
+        // Data Lowongan Kerja
+        const jobSources = [
+            { name: "LinkedIN", url: "https://www.linkedin.com/jobs/", icon: "fa-linkedin", desc: "Jaringan profesional terbesar di dunia." },
+            { name: "JobStreet", url: "https://www.jobstreet.co.id/", icon: "fa-briefcase", desc: "Situs cari kerja nomor 1 di Indonesia." },
+            { name: "Glassdoor", url: "https://www.glassdoor.com/", icon: "fa-building", desc: "Review gaji dan profil perusahaan transparan." },
+            { name: "Indeed", url: "https://id.indeed.com/", icon: "fa-search", desc: "Mesin pencari lowongan kerja global." },
+            { name: "Kalibrr", url: "https://www.kalibrr.com/", icon: "fa-star", desc: "Platform rekrutmen berbasis teknologi modern." },
+            { name: "Glints", url: "https://glints.com/id", icon: "fa-rocket", desc: "Fokus pada pengembangan karir anak muda." },
+            { name: "Karir.com", url: "https://www.karir.com/", icon: "fa-user-tie", desc: "Portal lowongan kerja lokal terpercaya." },
+            { name: "KitaLulus", url: "https://www.kitalulus.com/", icon: "fa-check-circle", desc: "Aplikasi cari kerja aman dan terverifikasi." }
+        ];
+
+        // Populate Cards
+        const jobList = document.getElementById('job-list');
+        jobSources.forEach(job => {
+            const card = document.createElement('a');
+            card.href = job.url;
+            card.target = "_blank";
+            card.className = "card-job p-6 bg-white dark:bg-slate-800 rounded-2xl border border-slate-200 dark:border-slate-700 shadow-sm flex items-start space-x-4 hover:border-blue-500 dark:hover:border-blue-400 group";
+            card.innerHTML = `
+                <div class="w-12 h-12 bg-blue-50 dark:bg-blue-900/30 rounded-xl flex items-center justify-center text-blue-600 dark:text-blue-400 group-hover:bg-blue-600 group-hover:text-white transition-colors text-xl">
+                    <i class="fas ${job.icon}"></i>
+                </div>
+                <div>
+                    <h3 class="font-bold text-lg group-hover:text-blue-600 dark:group-hover:text-blue-400">${job.name}</h3>
+                    <p class="text-sm text-slate-500 dark:text-slate-400">${job.desc}</p>
+                </div>
+            `;
+            jobList.appendChild(card);
+        });
+
+        // Theme Toggle Logic
+        const themeBtn = document.getElementById('theme-toggle');
+        const themeIcon = document.getElementById('theme-icon');
+        const html = document.documentElement;
+
+        themeBtn.addEventListener('click', () => {
+            document.body.classList.toggle('dark-mode');
+            if (document.body.classList.contains('dark-mode')) {
+                themeIcon.className = 'fas fa-sun text-lg text-yellow-400';
+                localStorage.setItem('theme', 'dark');
+            } else {
+                themeIcon.className = 'fas fa-moon text-lg';
+                localStorage.setItem('theme', 'light');
+            }
+        });
+
+        // Load Saved Theme
+        if (localStorage.getItem('theme') === 'dark') {
+            document.body.classList.add('dark-mode');
+            themeIcon.className = 'fas fa-sun text-lg text-yellow-400';
+        }
+
+        // Scroll to Top & Visibility
+        const btnUp = document.getElementById('btn-up');
+        window.onscroll = function() {
+            if (document.body.scrollTop > 300 || document.documentElement.scrollTop > 300) {
+                btnUp.classList.add('show');
+            } else {
+                btnUp.classList.remove('show');
+            }
+        };
+
+        btnUp.addEventListener('click', () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+    </script>
+</body>
+</html>
